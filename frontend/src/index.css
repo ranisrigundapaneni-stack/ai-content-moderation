@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+
+:root {
+  /* Color Palette */
+  --bg-base:       #0d0f17;
+  --bg-card:       #13151f;
+  --bg-elevated:   #1a1d2e;
+  --bg-input:      #0f1119;
+
+  --border:        rgba(255,255,255,0.07);
+  --border-focus:  rgba(139,92,246,0.6);
+
+  --text-primary:  #e2e8f0;
+  --text-secondary:#94a3b8;
+  --text-muted:    #64748b;
+
+  /* Accent - violet/purple */
+  --accent:        #8b5cf6;
+  --accent-light:  #a78bfa;
+  --accent-glow:   rgba(139,92,246,0.18);
+  --accent-dim:    rgba(139,92,246,0.10);
+
+  /* Status Colors */
+  --safe-color:    #10b981;
+  --safe-bg:       rgba(16,185,129,0.08);
+  --safe-border:   rgba(16,185,129,0.25);
+
+  --review-color:  #f59e0b;
+  --review-bg:     rgba(245,158,11,0.08);
+  --review-border: rgba(245,158,11,0.25);
+
+  --unsafe-color:  #f97316;
+  --unsafe-bg:     rgba(249,115,22,0.08);
+  --unsafe-border: rgba(249,115,22,0.25);
+
+  --blocked-color: #ef4444;
+  --blocked-bg:    rgba(239,68,68,0.08);
+  --blocked-border:rgba(239,68,68,0.25);
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Shadows */
+  --shadow-sm:  0 1px 3px rgba(0,0,0,0.4), 0 1px 2px rgba(0,0,0,0.3);
+  --shadow-md:  0 4px 16px rgba(0,0,0,0.5), 0 2px 6px rgba(0,0,0,0.3);
+  --shadow-lg:  0 10px 40px rgba(0,0,0,0.6), 0 4px 12px rgba(0,0,0,0.4);
+  --shadow-glow: 0 0 24px rgba(139,92,246,0.15);
+
+  /* Transitions */
+  --ease: cubic-bezier(0.4,0,0.2,1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  /* Subtle grid bg */
+  background-image:
+    radial-gradient(ellipse 80% 60% at 50% -10%, rgba(139,92,246,0.12) 0%, transparent 70%),
+    linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px);
+  background-size: 100% 100%, 40px 40px, 40px 40px;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,h2,h3 {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+p { margin: 0; }
